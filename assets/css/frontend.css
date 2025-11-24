@@ -1,0 +1,220 @@
+/**
+ * SiteBoost Frontend Styles
+ */
+
+/* Contact Form Styles */
+.siteboost-contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 32px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.siteboost-form-field {
+    margin-bottom: 20px;
+}
+
+.siteboost-form-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.siteboost-form-input,
+.siteboost-form-textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.siteboost-form-input:focus,
+.siteboost-form-textarea:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.siteboost-form-textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.siteboost-form-submit {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.siteboost-form-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+}
+
+.siteboost-form-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.siteboost-form-message {
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.siteboost-form-message.success {
+    background: #d1fae5;
+    color: #065f46;
+    border-left: 4px solid #10b981;
+}
+
+.siteboost-form-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border-left: 4px solid #ef4444;
+}
+
+/* Cookie Consent Banner */
+.siteboost-cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, #1f2937, #111827);
+    color: white;
+    padding: 20px;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    animation: slideUp 0.5s ease-out;
+}
+
+.siteboost-cookie-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.siteboost-cookie-text {
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.siteboost-cookie-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.siteboost-cookie-btn {
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.siteboost-cookie-accept {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+}
+
+.siteboost-cookie-accept:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.siteboost-cookie-decline {
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.siteboost-cookie-decline:hover {
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* Maintenance Mode */
+.siteboost-maintenance {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.siteboost-maintenance-content {
+    text-align: center;
+    color: white;
+    padding: 40px;
+}
+
+.siteboost-maintenance-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.siteboost-maintenance h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+}
+
+.siteboost-maintenance p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .siteboost-cookie-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .siteboost-cookie-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .siteboost-cookie-btn {
+        width: 100%;
+    }
+}
